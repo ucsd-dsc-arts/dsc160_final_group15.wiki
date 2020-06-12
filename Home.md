@@ -1,1 +1,22 @@
 Welcome to the dsc160_final_group15 wiki!
+
+We wanted to add a wiki to our project since not everybody knows exactly what all these packages and libraries do, and we thought it would be nice to give more info about how and why we did this project. 
+
+The project consists of taking thousands of images from the internet which have been organized by attributes of those paintings, in our case the attribute was the artist. In order to download these images, we use a software library called [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/). Different people in our group use different package managers and virtual environments to run their code. The best solution for our team was using Datahub and the University's computer's to download and run the Python NB. 
+
+In this scenario, we [VPN](https://blink.ucsd.edu/technology/network/connections/off-campus/VPN/) into the computer and run our scrapping library and additional code using a more powerful computer than what we own. This is fairly common, other package managers include Anaconda and virtual environments are also found within python natively. Virtual environments are just a way to denominate an instance of a 'collection of packages', these collection of packages are called virtual environments. 
+
+This is rather important because the libraries are updated routinely, thus, one needs to routinely update and modify their own code, and be conscious of the versions and dependencies of each release. 
+
+[what makes ml special?](https://www.quora.com/Why-is-machine-learning-so-popular#:~:text=They%20are%20features%20that%20resemble,the%20people%20commenting%20on%20it.)
+
+In case you are not so familiar with the 'inner workings' on ML/DS/AI or whatever two letters you want to use it boils down to learning models (developed by psychologists/cog.sci ppl), combined with data manipulation, statistics, and computer science. In essence, these models attempt to simulate the way humans think and provide us with predictions from sets of data too large for us to understand/parse. 
+
+In our specific case, the model was asked to learn from a bunch of Picasso paintings, what makes Picasso, well, Picasso. The model looks at patterns of pixel data across the body of work to identify key techniques and palettes. We can then combine our Picasso techniques with other images, to create a morphed image. 
+
+Link to video (some incongruencies due to COVID situation = miscommunication)
+
+More...
+
+
+
